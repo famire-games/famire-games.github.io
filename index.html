@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Famire — Independent Game Studio</title>
+<meta name="description" content="Famire (파미레) is an independent game developer from South Korea making small, sharp games for PC and mobile.">
+<style>
+  :root { --bg:#14121a; --panel:#1e1b27; --line:#2f2a3b; --fg:#f1ece2; --muted:#a79fb4; --gold:#f2c14e; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 16px; }
+  header { padding:56px 0 32px; border-bottom:1px solid var(--line); }
+  header h1 { margin:0; font-size:44px; letter-spacing:.04em; }
+  header h1 span { color:var(--gold); }
+  header p { margin:8px 0 0; color:var(--muted); }
+  h2 { margin:40px 0 16px; font-size:22px; }
+  .games { display:grid; gap:18px; }
+  .game { display:grid; grid-template-columns:280px 1fr; gap:18px; background:var(--panel); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
+  .game img { width:100%; height:100%; object-fit:cover; display:block; min-height:160px; }
+  .game .ph { display:flex; align-items:center; justify-content:center; min-height:160px; background:#24202f; color:var(--muted); font-size:28px; letter-spacing:.08em; }
+  .game .txt { padding:16px 18px 16px 0; }
+  .game h3 { margin:0 0 4px; font-size:20px; }
+  .tag { display:inline-block; font-size:12px; color:var(--bg); background:var(--gold); padding:1px 8px; border-radius:20px; margin:0 6px 6px 0; }
+  .tag.dim { background:var(--line); color:var(--muted); }
+  .game p { margin:6px 0 0; color:#d9d2e3; }
+  .ko { color:var(--muted); font-size:14px; }
+  .contact { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:18px; }
+  .contact a { color:var(--gold); }
+  footer { color:var(--muted); font-size:13px; padding:40px 0 48px; }
+  @media (max-width:640px) { .game { grid-template-columns:1fr; } .game .txt { padding:0 16px 16px; } header h1 { font-size:34px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1><span>Famire</span> · 파미레</h1>
+    <p>Independent game studio from South Korea — small, sharp games for PC and mobile.<br>
+    <span class="ko">대한민국의 1인 게임 개발사입니다. PC와 모바일용 게임을 만듭니다.</span></p>
+  </header>
+
+  <h2>Games</h2>
+  <div class="games">
+    <article class="game">
+      <img src="img/sniper_header.jpg" alt="SNIPER HILLS" style="object-position:left center">
+      <div class="txt">
+        <h3>SNIPER HILLS</h3>
+        <span class="tag">PC · Steam</span><span class="tag dim">Coming soon</span>
+        <p>A 3v3 sniper-only duel across two hills: 13 real-world rifles, bullet drop, ghillie suits, and a rule that forces you to fire every 20 seconds.</p>
+        <p class="ko">두 언덕 사이에서 벌어지는 저격총 전용 3대3 대결. 실제 저격총 13종, 탄도 낙차, 20초 사격 규칙.</p>
+      </div>
+    </article>
+
+    <article class="game">
+      <img src="img/dizzy_shot.jpg" alt="Dizzy Brawl">
+      <div class="txt">
+        <h3>Dizzy Brawl <span class="ko">어질어질대난투</span></h3>
+        <span class="tag">Android · Google Play</span><span class="tag dim">Coming soon</span>
+        <p>A 12-player pixel brawl against 11 AI rivals. 7 classes, 4 battlefields — survive and take first place. Play offline, anytime.</p>
+        <p class="ko">AI 11명과 겨루는 픽셀 난투. 직업 7종, 전장 4곳에서 1위를 노려라. 인터넷 없이도 바로 한 판.</p>
+        <p class="ko"><a href="dizzy-brawl-privacy.html" style="color:var(--gold)">Privacy Policy · 개인정보처리방침</a></p>
+      </div>
+    </article>
+
+    <article class="game">
+      <div class="ph">ONE WEEK</div>
+      <div class="txt">
+        <h3>One Week</h3>
+        <span class="tag">PC</span><span class="tag dim">In development</span>
+        <p>Zombie survival meets social deduction. Twelve survivors must restore the radio and call for rescue in five days — but not everyone wants to be saved.</p>
+        <p class="ko">좀비 생존 + 마피아식 추리. 생존자 12명이 5일 안에 통신을 살려 헬기를 불러야 하지만, 모두가 구조를 원하지는 않는다.</p>
+      </div>
+    </article>
+  </div>
+
+  <h2>Contact</h2>
+  <div class="contact">
+    <p style="margin:0">Business &amp; support · 문의: <a href="mailto:meph0333@gmail.com">meph0333@gmail.com</a></p>
+    <p class="ko" style="margin:6px 0 0">Famire (파미레) · Republic of Korea</p>
+  </div>
+
+  <footer>© 2026 Famire. All rights reserved.</footer>
+</div>
+</body>
+</html>
